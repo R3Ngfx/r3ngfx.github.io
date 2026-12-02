@@ -2,20 +2,12 @@ body { background-color: #FFFFFF;}
 ::selection { background-color:#FFC100; color:#000; text-decoration:none }
 
 mark { background-color:#FFC100; color:#000; }
-mark::selection { background-color:#000; color:#ffc100; }
+mark::selection { background-color:#000; color:#FFC100; }
 
 @font-face { font-family: Geist; src: url('../fonts/Geist/Geist-Regular.ttf'); }
 @font-face { font-family: Geist; font-weight: bold; src: url('../fonts/Geist/Geist-Bold.ttf'); }
-
+@font-face { font-family: Geist; font-weight: 800; src: url('../fonts/Geist/Geist-Black.ttf'); }
 @font-face { font-family: Orbitron; src: url('../fonts/Orbitron/Orbitron-Black.ttf'); }
-
-.display-flex{
-	display: flex;
-}
-
-.space-between{
-	justify-content: space-between;
-}
 
 body {
 	width: 100vw;
@@ -50,6 +42,7 @@ h1 {
 	font-family: Orbitron, sans-serif;
 	width: fit-content;
 	text-transform: uppercase;
+	font-size: 4em;
 }
 
 h2:before {
@@ -61,6 +54,7 @@ h2:before {
 	background: #000000;
 }
 h2 {
+	clear: both;
 	padding-bottom: 0px;
 	margin-bottom: 8px;
 	border-bottom: solid 0.2em #000000;
@@ -75,19 +69,37 @@ i {
 	color: #888888;
 }
 
-.centered-img {
+section {
+	clear: both;
+}
+
+.image-center {
 	display: block;
 	margin-left: auto;
 	margin-right: auto;
-	width: 80%;
+	width: 75%;
 }
 
-.right-img {
-	display: block;
+.image-right {
+	margin-left: 24px;
+	margin-bottom: 1em;
 	float: right;
-	width: 100%;
-	margin-top: 20px;
+	img {
+		width: 100%;
+		height: auto;
+	}
 }
+
+.image-left {
+	margin-right: 24px;
+	float: left;
+	margin-bottom: 1em;
+	img {
+		width: 100%;
+		height: auto;
+	}
+}
+
 
 code {
 	border: 1px solid #AAAAAA;
@@ -104,6 +116,7 @@ code {
 	width: 70%;
 	margin: 0 auto;
 	padding-bottom: 15vh;
+	padding-top: 11px;
 
 	a { color: #000000; font-weight:bold; text-decoration:none }
 	a:hover { background-color:#FFC100; color:#000 }
@@ -123,7 +136,7 @@ code {
 	}
 
 	p {
-		font-size: 1em;
+		font-size: 1.em;
 		text-align: justify;
 	}
 
@@ -144,15 +157,34 @@ code {
 	}
 }
 
+button {
+	float: right;
+	font-size: 1.em;
+	font-family: Geist;
+	font-weight: 800;
+	background: black;
+	border: 6px solid black;
+	a {
+		color: white !important;
+	}
+}
+
+button:hover {
+	color: black !important;
+	background: #FFC100;
+	border: 6px solid #FFC100;
+	a {
+		color: black !important;
+	}
+}
+
 .list-element {
 	display: flex;
 	justify-content: space-between;
 }
 
-a.silent-link:before {content:""}
-a.silent-link:after {content:""}
-.silent-link a:before{content:""}
-.silent-link a:after{content:""}
+a.silent-link:before { display: none; }
+a.silent-link:after { display: none; }
 
 .title {
 	background-color: white;
@@ -194,6 +226,10 @@ a.silent-link:after {content:""}
 	text-align: right !important;
 }
 
+.outline {
+	outline: 3px solid black;
+}
+
 /* NAVIGATION BAR */
 
 .logo{
@@ -201,7 +237,7 @@ a.silent-link:after {content:""}
 	background-color: #000000;
 	font-size: 2em;
 	color: #FFFFFF;
-	padding: 3.5px 0px 3.5px 14px;
+	padding: 5.5px 0px 5.5px 14px;
 	font-family: Orbitron, sans-serif;
 	text-align: inherit;
 	cursor: pointer;
@@ -248,40 +284,15 @@ a.silent-link:after {content:""}
 	border-bottom: 0;
 	font-family: Geist, sans-serif;
 	display: flex;
-
-	a {
-		font-size: 3em;
-		color: #000000;
-		text-decoration:none;
-		font-weight: bold;
-		margin-top: 0.25em;
-		margin-left: 2.5%;
-		margin-right: 2.5%;
-		height: inherit;
-	}
-	a:hover { background-color:#FFC100; color: #000000; text-decoration:none }
 }
 
-.desktop-only {
-	width: auto;
-	height: auto;
-	visibility: visible;
-	overflow: auto;
+
+.landscape-only {
 }
-.mobile-only {
-	width: 0;
-	height: 0;
+
+.portrait-only {
+	display: none;
 	visibility: hidden;
-	overflow: hidden;
-}
-
-.text-left-wrapper{
-	width: 65%;
-	padding-right: 50px;
-}
-
-.image-right-wrapper{
-	width: 35%;
 }
 
 .img-caption{
@@ -299,6 +310,13 @@ a.silent-link:after {content:""}
 	border-top: solid 4px #000000; ;
 }
 
+.navigation {
+	ul {
+		padding-left: 1.5em;
+	}
+}
+
+
 /* IMAGE GALLERY */
 
 .gallery-container {
@@ -307,18 +325,21 @@ a.silent-link:after {content:""}
 }
 
 .gallery-picture {
-	margin: 10px;
-	border: 0.2em solid #000;
 	float: left;
-	width: 45%;
-
+	width: 50%;
+	.container {
+		margin: 10px;
+		width: calc(100% - 20px);
+		outline: 3px solid black;
+		outline-offset: -1.5px;
+	}
 }
 
 .gallery-image {
 	margin: 6px;
 	border: 0.2em solid #000;
 	float: left;
-	width: 30%;
+	width: calc(33.333% - 12px - 0.4em);
 }
 
 .gallery-image img {

@@ -5,8 +5,9 @@
 		<title>R3N - About</title>
 <!-- import start -->
 		<meta charset="UTF-8">
+		<link rel="stylesheet" type="text/css" href="/css/normalize.css" media="screen"/>
 		<link rel="stylesheet" type="text/css" href="/css/style.css" media="screen"/>
-		<link rel="stylesheet" type="text/css" href="/css/responsive.css" media="screen"/>
+		<link rel="stylesheet" type="text/css" href="/css/portrait.css" media="screen"/>
 		<link rel="icon" type="image/x-icon" href="/assets/images/r3n.ico">
 <!-- import end -->
 	</head>
@@ -16,16 +17,24 @@
 <!-- navigation start -->
 		<div class="top-sidebar">
 			<div class="logo" onclick="location.href='/';"> R3N </div>
-			<a href="/about.html"> About </a>
-			<a href="/works.html"> Works </a>
-			<!-- <a href="/blog.html"> Blog </a> -->
+			<a href="/navigation.html" style="height: 4em; aspect-ratio: 1/1;">
+				<div style="height: 4em; aspect-ratio: 1/1;">
+					<img src="/assets/images/menu.svg" style="height: auto; width: auto">
+				</div>
+			</a>
 		</div>
 		<div class="left-sidebar">
 			<div class="logo" onclick="location.href='/';"> R3N </div>
 			<ul>
 				<li> <a href="/about.html"> About </a> </li>
-				<li> <a href="/works.html"> Works </a> </li>
 				<li> <a href="/services.html"> Services </a> </li>
+				<li> <a href="/works.html"> Works </a> </li>
+				<ul style="list-style-type: square;">
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/visuals.html"> Visuals </a> </li>
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/events.html"> Events </a> </li>
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/videogames.html"> Video Games </a> </li>
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/other.html"> Other </a> </li>
+				</ul>
 				<!-- <li> <a href="/blog.html"> Blog </a> </li> -->
 			</ul>
 		</div>
@@ -33,35 +42,20 @@
 
 		<div class="main">
 
-			<div class="title"><p>About</p></div>
+			<h1>About</h1>
 
-			<div class="desktop-only">
-				<div class="display-flex">
-					<div class="text-left-wrapper">
-						<p>I'm Mateo Vallejo, a freelance digital artist and programmer based in Zaragoza, Spain. I have a Bachelor's Degree in Computer Engineering and a Master's Degree in Robotics, Graphics and Computer Vision.</p>
-						<p>My main interests are in computer graphics, creative coding, immersive art, and interactive multimedia. </p>
-						<p>My work focuses on the application of realtime rendering and graphics programming techniques for the development of artistic productions. I make a wide variety of audiovisual productions such as interactive experiences, music videos, motion graphics, visualizers for live events and video games.</p>
-						<p>I am part of <a href="https://www.pvre.life/">Pure Life</a>, a Manchester-based music label and art collective, working with a global network of artists and musicians developing a wide variety of audiovisual productions.</p>
-						<p>I am also part of <a href="https://allagramstudio.com/">Allagram Studio</a>, a 3D studio specialized in visual production, 3D modelling, marketing strategies, and immersive visual experiences for brands, agencies, and corporate events.<p>
-					</div>
-
-					<div class="image-right-wrapper">
-						<img src="assets/images/r3n.png" alt="R3N" class="right-img">
-						<div class="img-shout-out">Photo by Panta Rhei, 2025, Zaragoza, Spain.</div>
-					</div>
-				</div>
+			<div style="width: 35%" class="landscape-only image-right">
+				<img src="assets/images/r3n.png" alt="R3N">
+				<div class="img-shout-out">Photo by Panta Rhei, 2025, Zaragoza, Spain.</div>
 			</div>
+			<p>I'm Mateo Vallejo, a freelance programmer and technical artist based in Zaragoza, Spain. I have a Bachelor's Degree in Computer Engineering and a Master's Degree in Robotics, Graphics and Computer Vision.</p>
+			<img class="portrait-only image-center" src="assets/images/R3N_mobile.jpg" alt="R3N">
+			<div class="portrait-only img-shout-out">Photo by Virtua Lumin, 2022, London, UK.</div>
+			<p>My main interests are in computer graphics, creative coding, immersive art, and interactive multimedia. </p>
+			<p>My work focuses on the application of realtime rendering and graphics programming techniques for the development of artistic productions. I make a wide variety of audiovisual productions such as interactive experiences, music videos, motion graphics, visualizers for live events and video games.</p>
+			<p>I am part of <a href="https://www.pvre.life/">Pure Life</a>, a Manchester-based music label and art collective, working with a global network of artists and musicians developing multimedia projects of intersecting artistic practices.</p>
+			<p>I am also part of <a href="https://allagramstudio.com/">Allagram Studio</a>, a 3D studio specialized in visual production, 3D modelling, marketing strategies, and immersive visual experiences for brands, agencies, and corporate events.<p>
 
-			<div class="mobile-only">
-
-						<p>I'm Mateo Vallejo, a freelance digital artist and programmer based in Zaragoza, Spain. I have a Bachelor's Degree in Computer Engineering and a Master's Degree in Robotics, Graphics and Computer Vision.</p>
-						<img src="assets/images/R3N_mobile.jpg" alt="R3N" class="right-img">
-						<div class="img-shout-out">Photo by Virtua Lumin, 2022, London, UK.</div>
-						<p>My main interests are in computer graphics, creative coding, immersive art, and multimedia. </p>
-						<p>My work focuses on the application of realtime rendering and graphics programming techniques for the development of artistic productions. I make a wide variety of audiovisual productions such as interactive experiences, music videos, motion graphics, visualizers for live events and video games.</p>
-						<p>I am part of <a href="https://www.pvre.life/">Pure Life</a>, a Manchester-based music label and art collective, working with a global network of artists and musicians developing a wide variety of audiovisual productions.</p>
-						<p>I am also part of <a href="https://allagramstudio.com/">Allagram Studio</a>, a 3D studio specialized in visual production, 3D modelling, marketing strategies and immersive visual experiences for brands, agencies, and corporate events.<p>
-			</div>
 
 			<h2>Links</h2>
 			<ul>

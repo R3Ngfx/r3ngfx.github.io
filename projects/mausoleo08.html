@@ -5,8 +5,9 @@
 		<title>Mausoleo 0.8</title>
 <!-- import start -->
 		<meta charset="UTF-8">
+		<link rel="stylesheet" type="text/css" href="/css/normalize.css" media="screen"/>
 		<link rel="stylesheet" type="text/css" href="/css/style.css" media="screen"/>
-		<link rel="stylesheet" type="text/css" href="/css/responsive.css" media="screen"/>
+		<link rel="stylesheet" type="text/css" href="/css/portrait.css" media="screen"/>
 		<link rel="icon" type="image/x-icon" href="/assets/images/r3n.ico">
 <!-- import end -->
 	</head>
@@ -16,16 +17,24 @@
 <!-- navigation start -->
 		<div class="top-sidebar">
 			<div class="logo" onclick="location.href='/';"> R3N </div>
-			<a href="/about.html"> About </a>
-			<a href="/works.html"> Works </a>
-			<!-- <a href="/blog.html"> Blog </a> -->
+			<a href="/navigation.html" style="height: 4em; aspect-ratio: 1/1;">
+				<div style="height: 4em; aspect-ratio: 1/1;">
+					<img src="/assets/images/menu.svg" style="height: auto; width: auto">
+				</div>
+			</a>
 		</div>
 		<div class="left-sidebar">
 			<div class="logo" onclick="location.href='/';"> R3N </div>
 			<ul>
 				<li> <a href="/about.html"> About </a> </li>
-				<li> <a href="/works.html"> Works </a> </li>
 				<li> <a href="/services.html"> Services </a> </li>
+				<li> <a href="/works.html"> Works </a> </li>
+				<ul style="list-style-type: square;">
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/visuals.html"> Visuals </a> </li>
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/events.html"> Events </a> </li>
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/videogames.html"> Video Games </a> </li>
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/other.html"> Other </a> </li>
+				</ul>
 				<!-- <li> <a href="/blog.html"> Blog </a> </li> -->
 			</ul>
 		</div>
@@ -33,26 +42,18 @@
 
 		<div class="main">
 
-			<div class="title"><p>Mausoleo 0.8</p></div>
+			<h1>Mausoleo 0.8</h1>
+
 			<p></p>
-
-			<div class="desktop-only">
-				<div class="display-flex">
-					<a class="silent-link" style="width:50%" href="https://youtu.be/Tj3-4m2qwM8">
-						<img src="../assets/images/mausoleo.png" width="100%" height="auto" alt="Mausoleo 0.8">
-					</a>
-					<p style="margin: 0 0 0 20px; width:50%">
-						Mausoleo 0.8 is a video artwork made for the 2023 Creative Screens contest, where it won first prize and was subsequently displayed on the 20+20 meter wide media facade of the Etopia Center for Arts and Technology during the month of March 2024.
-					</p>
-				</div>
-			</div>
-
-			<div class="mobile-only">
-				<a class="silent-link" href="https://youtu.be/Tj3-4m2qwM8">
-					<img src="../assets/images/mausoleo.png" width="100%" height="auto" alt="Mausoleo 0.8">
-				</a>
-				<p> Mausoleo 0.8 is a video artwork made for the 2023 Creative Screens contest, where it won first prize and was subsequently displayed on the 20+20 meter wide media facade of the Etopia Center for Arts and Technology during the month of March 2024. </p>
-			</div>
+			<a class="landscape-only silent-link image-left" style="width:50%" href="https://youtu.be/Tj3-4m2qwM8">
+				<img class="outline" src="../assets/images/mausoleo.png" width="100%" height="auto" alt="Mausoleo 0.8">
+			</a>
+			<a class="portrait-only silent-link image-center" href="https://youtu.be/Tj3-4m2qwM8">
+				<img class="outline" src="../assets/images/mausoleo.png" width="100%" height="auto" alt="Mausoleo 0.8">
+			</a>
+			<p>
+				Mausoleo 0.8 is a video artwork made for the 2023 Creative Screens contest, where it won first prize and was subsequently displayed on the 20+20 meter wide media facade of the Etopia Center for Arts and Technology during the month of March 2024.
+			</p>
 
 			<h2>Description</h2>
 			<p>Mausoleo 0.8 is my entry to the 2023 (and in retrospect, final) edition of the Creative Screens contest, organized by the Fundación Zaragoza Conocimiento and Ayuntamiento de Zaragoza for the Etopia Center for Arts and Technology in Zaragoza, Spain.</p>

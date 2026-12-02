@@ -4,8 +4,9 @@
 		<title>R3N - Services</title>
 <!-- import start -->
 		<meta charset="UTF-8">
+		<link rel="stylesheet" type="text/css" href="/css/normalize.css" media="screen"/>
 		<link rel="stylesheet" type="text/css" href="/css/style.css" media="screen"/>
-		<link rel="stylesheet" type="text/css" href="/css/responsive.css" media="screen"/>
+		<link rel="stylesheet" type="text/css" href="/css/portrait.css" media="screen"/>
 		<link rel="icon" type="image/x-icon" href="/assets/images/r3n.ico">
 <!-- import end -->
 	</head>
@@ -14,16 +15,24 @@
 <!-- navigation start -->
 		<div class="top-sidebar">
 			<div class="logo" onclick="location.href='/';"> R3N </div>
-			<a href="/about.html"> About </a>
-			<a href="/works.html"> Works </a>
-			<!-- <a href="/blog.html"> Blog </a> -->
+			<a href="/navigation.html" style="height: 4em; aspect-ratio: 1/1;">
+				<div style="height: 4em; aspect-ratio: 1/1;">
+					<img src="/assets/images/menu.svg" style="height: auto; width: auto">
+				</div>
+			</a>
 		</div>
 		<div class="left-sidebar">
 			<div class="logo" onclick="location.href='/';"> R3N </div>
 			<ul>
 				<li> <a href="/about.html"> About </a> </li>
-				<li> <a href="/works.html"> Works </a> </li>
 				<li> <a href="/services.html"> Services </a> </li>
+				<li> <a href="/works.html"> Works </a> </li>
+				<ul style="list-style-type: square;">
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/visuals.html"> Visuals </a> </li>
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/events.html"> Events </a> </li>
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/videogames.html"> Video Games </a> </li>
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/other.html"> Other </a> </li>
+				</ul>
 				<!-- <li> <a href="/blog.html"> Blog </a> </li> -->
 			</ul>
 		</div>
@@ -31,7 +40,7 @@
 
 		<div class="main">
 
-			<div class="title"><p>Services</p></div>
+			<h1>Services</h1>
 
 			<p><i> Esta página también está disponible en <a href="./es/servicios.html">Español</a> </i></p>
 
@@ -50,8 +59,8 @@
 
 				<div class="gallery-container">
 
-					<a class="silent-link" href="works/purelivefestival.html">
-						<div class="gallery-picture" style="width: 63.5%">
+					<a class="silent-link" href="projects/purelivefestival.html">
+						<div class="gallery-picture" style="width: 67%">
 							<div class="container">
 									<img src="assets/images/purelive_collage.png" width="100%" height="auto" alt="Pure Live II visualizers">
 									<div class="gallery-description">
@@ -62,7 +71,7 @@
 					</a>
 
 					<a class="silent-link" href="https://www.youtube.com/watch?v=8Za0RknbU80">
-						<div class="gallery-picture" style="width: 30%">
+						<div class="gallery-picture" style="width: 32.5%">
 							<div class="container">
 									<img src="assets/images/redGatesCeremony.png" width="100%" height="auto" alt="Red Gates album visualizer">
 									<div class="gallery-description">
@@ -73,7 +82,7 @@
 					</a>
 
 					<a class="silent-link" href="https://youtu.be/LIAqjPj79i0">
-						<div class="gallery-picture" style="width: 30%">
+						<div class="gallery-picture" style="width: 32.5%">
 							<div class="container">
 									<img src="assets/images/magi2.png" width="100%" height="auto" alt="The MAGI System 2.0 album visualizer">
 									<div class="gallery-description">
@@ -97,7 +106,7 @@
 				<div class="gallery-container">
 
 					<a class="silent-link" href="assets/images/eulalieLive.jpg">
-						<div class="gallery-picture" style="width: 16.9%">
+						<div class="gallery-picture" style="width: 19.5%">
 							<div class="container">
 									<img src="assets/images/eulalieLive.jpg" width="100%" height="auto" alt="Eulalie live at Pure Live: London, 2022">
 									<div class="gallery-description">
@@ -108,7 +117,7 @@
 					</a>
 
 					<a class="silent-link" href="assets/images/eleganceLive.jpg">
-						<div class="gallery-picture" style="width: 33.5%">
+						<div class="gallery-picture" style="width: 37.1%">
 							<div class="container">
 									<img src="assets/images/eleganceLive.jpg" width="100%" height="auto" alt="Elegance of the Damned live at Pure Live: London II, 2023">
 									<div class="gallery-description">
@@ -119,7 +128,7 @@
 					</a>
 
 					<a class="silent-link" href="https://eufonic.net/activitat/hyetal-r3n/">
-						<div class="gallery-picture" style="width: 39%">
+						<div class="gallery-picture" style="width: 42.9%">
 							<div class="container">
 									<img src="assets/images/redGatesLive2.jpg" width="100%" height="auto" alt="Red Gates live at Eufònic Festival, 2025">
 									<div class="gallery-description">
@@ -143,7 +152,7 @@
 				<div class="gallery-container">
 
 					<a class="silent-link" href="https://purelifetapes.bandcamp.com/album/red-gates">
-						<div class="gallery-picture" style="width: 35.5%">
+						<div class="gallery-picture" style="width: 38%">
 							<div class="container">
 									<img src="assets/images/RedGatesCover.jpg" width="100%" height="auto" alt="Red Gates album cover">
 									<div class="gallery-description">
@@ -153,24 +162,24 @@
 						</div>
 					</a>
 
-					<a class="silent-link" href="https://www.instagram.com/faciii_/p/C56AEKCoENb/">
-						<div class="gallery-picture" style="width: 20%">
+					<a class="silent-link" href="">
+						<div class="gallery-picture" style="width: 26.9%">
 							<div class="container">
 									<video width="100%" height="auto" autoplay muted loop>
-										<source src="assets/videos/SeParaTodoSpotifyCanvas.mp4" type="video/mp4">
+										<source src="assets/videos/swarm_enc.mp4" type="video/mp4">
 									</video>
 									<div class="gallery-description">
-										<p>Spotify Canvas for Faci - Se Para Todo</p>
+										<p>Chronoglyph</p>
 									</div>
 							</div>
 						</div>
 					</a>
 
 					<a class="silent-link" href="https://www.instagram.com/pureliferecords/reel/DOMDZrLAZJB/">
-						<div class="gallery-picture" style="width: 31.6%">
+						<div class="gallery-picture" style="width: 34.5%">
 							<div class="container">
 									<video width="100%" height="auto" autoplay muted loop>
-										<source src="assets/videos/CryoGC.mp4" type="video/mp4">
+										<source src="assets/videos/CryoGC_enc.mp4" type="video/mp4">
 									</video>
 									<div class="gallery-description">
 										<p>Logo animation for Cryosauna - Indigo Cubic Memories (in the style of the original GameCube)</p>
@@ -180,7 +189,7 @@
 					</a>
 
 					<a class="silent-link" href="https://kuroiamedream.bandcamp.com/album/sacred-era-alt-versions-b-sides-and-rarities-collection">
-						<div class="gallery-picture" style="width: 31.6%">
+						<div class="gallery-picture" style="width: 34.5%">
 							<div class="container">
 									<img src="assets/images/sacredEraExtended.png" width="100%" height="auto" alt="Kuroi Ame - Sacred Era extended artwork">
 									<div class="gallery-description">
@@ -205,8 +214,8 @@
 
 				<div class="gallery-container">
 
-					<a class="silent-link" href="works/mausoleo08.html">
-						<div class="gallery-picture" style="width: 60%">
+					<a class="silent-link" href="projects/mausoleo08.html">
+						<div class="gallery-picture" style="width: 65.5%">
 							<div class="container">
 									<img src="assets/images/mausoleo08_2.png" width="100%" height="auto" alt="Mausoleo 0.8">
 									<div class="gallery-description">
@@ -217,7 +226,7 @@
 					</a>
 
 					<a class="silent-link" href="https://youtu.be/8tzKAw-p0dA">
-						<div class="gallery-picture" style="width: 30%">
+						<div class="gallery-picture" style="width: 34%">
 							<div class="container">
 									<img src="assets/images/wusoVideo360.png" width="100%" height="auto" alt="Wuso - You'll be okay, I promise 360º video">
 									<div class="gallery-description">
@@ -228,7 +237,7 @@
 					</a>
 
 					<a class="silent-link" href="assets/images/remoteInstallation.png">
-						<div class="gallery-picture" style="width: 30%">
+						<div class="gallery-picture" style="width: 34%">
 							<div class="container">
 									<img src="assets/images/remoteInstallation.png" width="100%" height="auto" alt="Remote interactive installation concept">
 									<div class="gallery-description">
@@ -244,9 +253,9 @@
 
 				<p>Development of standalone desktop applications, video games, websites, assisting on development and other technical programming support.</p>
 
-				<p>I have professional experience with C, C++, C# and Python on the development of a wide variety of solutions for creative and scientific purposes. Knowledgeable in other languages and frameworks such as Java and HTML/CSS/Javascript among others.</p>
+				<p>I have professional experience with C, C++, C# and Python on the development of a wide variety of solutions for creative and scientific purposes. Knowledgeable in other languages and frameworks such as Java and PHP/HTML/CSS/Javascript among others.</p>
 
-				<p>I have experience in different areas of game development, including systems programing, user interface design, and technical art.</p>
+				<p>I have experience in different areas of game development, including systems programing, user interface design, and technical art, using game engines like Unity and Godot.</p>
 
 
 				<h3>Examples</h3>
@@ -254,7 +263,7 @@
 				<div class="gallery-container">
 
 					<a class="silent-link" href="https://github.com/R3Ngfx/infra">
-						<div class="gallery-picture" style="width: 30%">
+						<div class="gallery-picture" style="width: 33%">
 							<div class="container">
 									<img src="assets/images/infra2.png" width="100%" height="auto" alt="Infra">
 									<div class="gallery-description">
@@ -266,7 +275,7 @@
 
 
 					<a class="silent-link" href="https://pvre.life/red-gates/">
-						<div class="gallery-picture" style="width: 30%">
+						<div class="gallery-picture" style="width: 33%">
 							<div class="container">
 									<img src="assets/images/redgateswebsite.png" width="100%" height="auto" alt="Red Gates website">
 									<div class="gallery-description">
@@ -278,7 +287,7 @@
 
 
 					<a class="silent-link" href="https://graphics.unizar.es/projects/AViSal360_2024/">
-						<div class="gallery-picture" style="width: 30%">
+						<div class="gallery-picture" style="width: 33%">
 							<div class="container">
 									<img src="assets/images/ambisonicUpscaler.png" width="100%" height="auto" alt="Ambisonic audio energy map renderer">
 									<div class="gallery-description">

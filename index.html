@@ -5,8 +5,9 @@
 		<title>R3N</title>
 <!-- import start -->
 		<meta charset="UTF-8">
+		<link rel="stylesheet" type="text/css" href="/css/normalize.css" media="screen"/>
 		<link rel="stylesheet" type="text/css" href="/css/style.css" media="screen"/>
-		<link rel="stylesheet" type="text/css" href="/css/responsive.css" media="screen"/>
+		<link rel="stylesheet" type="text/css" href="/css/portrait.css" media="screen"/>
 		<link rel="icon" type="image/x-icon" href="/assets/images/r3n.ico">
 <!-- import end -->
 	</head>
@@ -16,16 +17,24 @@
 <!-- navigation start -->
 		<div class="top-sidebar">
 			<div class="logo" onclick="location.href='/';"> R3N </div>
-			<a href="/about.html"> About </a>
-			<a href="/works.html"> Works </a>
-			<!-- <a href="/blog.html"> Blog </a> -->
+			<a href="/navigation.html" style="height: 4em; aspect-ratio: 1/1;">
+				<div style="height: 4em; aspect-ratio: 1/1;">
+					<img src="/assets/images/menu.svg" style="height: auto; width: auto">
+				</div>
+			</a>
 		</div>
 		<div class="left-sidebar">
 			<div class="logo" onclick="location.href='/';"> R3N </div>
 			<ul>
 				<li> <a href="/about.html"> About </a> </li>
-				<li> <a href="/works.html"> Works </a> </li>
 				<li> <a href="/services.html"> Services </a> </li>
+				<li> <a href="/works.html"> Works </a> </li>
+				<ul style="list-style-type: square;">
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/visuals.html"> Visuals </a> </li>
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/events.html"> Events </a> </li>
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/videogames.html"> Video Games </a> </li>
+					<li style="margin-left: 50px;font-size: 1.25em;"> <a href="/other.html"> Other </a> </li>
+				</ul>
 				<!-- <li> <a href="/blog.html"> Blog </a> </li> -->
 			</ul>
 		</div>
@@ -33,31 +42,29 @@
 
 		<div class="main">
 
-			<div class="title"><p>R3N</p></div>
+			<h1>R3N</h1>
 
-			<p class="subtitle">Computer engineer and digital artist. I make a wide variety of digital and interactive media, including video games, music videos and visualizers for live events.</p>
+			<p>Computer engineer and digital artist. I make a wide variety of digital and interactive media, including video games, music videos and visualizers for live events.</p>
 			
 			<h2>Visuals</h2>
 			<p>Music videos, album visualizers and other video-based media.</p>
-			<div class="silent-link">
-				<a href="/visuals.html"><img src="assets/images/visuals-yellow.png" width="100%" height="auto" alt="Visuals"></a>
-			</div>
+			<a class="landscape-only silent-link" href="/visuals.html"><img src="assets/images/cover-visuals.jpg" width="100%" height="auto" alt="Visuals"></a>
+			<a class="portrait-only silent-link" href="/visuals.html"><img src="assets/images/cover-visuals-portrait.jpg" width="100%" height="auto" alt="Visuals"></a>
+
+			<h2>Events</h2>
+			<p>Realtime visuals for live events and performances.</p>
+			<a class="landscape-only silent-link" href="events.html" ><img src="assets/images/cover-events.jpg" width="100%" height="auto" alt="Live events" ></a>
+			<a class="portrait-only silent-link" href="events.html" ><img src="assets/images/cover-events-portrait.jpg" width="100%" height="auto" alt="Live events" ></a>
 
 			<h2>Video Games</h2>
 			<p>Video games and interactive experiences.</p>
-			<div class="silent-link">
-			<a href="/videogames.html" ><img src="assets/images/videogames-yellow.png" width="100%" height="auto" alt="Video games" ></a>
-			</div>
-
-			<h2>Events</h2>
-			<p>Realtime visuals for live events and performances. I make custom audio visualization software for music festivals, as well as VJing and livecoding.</p>
-			<div class="silent-link">
-			<a href="" ><img src="assets/images/events-yellow.png" width="100%" height="auto" alt="Live events" ></a>
-			</div>
+			<a class="landscape-only silent-link" href="/videogames.html" ><img src="assets/images/cover-videogames.jpg" width="100%" height="auto" alt="Video games" ></a>
+			<a class="portrait-only silent-link" href="/videogames.html" ><img src="assets/images/cover-videogames-portrait.jpg" width="100%" height="auto" alt="Video games" ></a>
 
 			<h2>Other</h2>
-			<p>Software development, shader art, and other small experiments.</p>
-			<!-- <img src="img/visuals-yellow.png" width="100%" height="auto" alt="R3N Visuals"> -->
+			<p>Software development, research, photography, and other small experiments.</p>
+			<a class="landscape-only silent-link" href="/other.html" ><img src="assets/images/cover-other.jpg" width="100%" height="auto" alt="Other" ></a>
+			<a class="portrait-only silent-link" href="/other.html" ><img src="assets/images/cover-other-portrait.jpg" width="100%" height="auto" alt="Other" ></a>
 
 
 		</div>
